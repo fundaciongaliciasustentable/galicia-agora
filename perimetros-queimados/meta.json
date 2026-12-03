@@ -1,17 +1,21 @@
 {
   "layer_id": "perimetros-queimados",
-  "published_at": "2026-12-01T07:39:43.575Z",
-  "fetched_at": "2026-12-02T09:02:26.045Z",
-  "last_success_at": "2026-12-02T09:02:26.045Z",
+  "published_at": "2026-12-02T15:16:09.616Z",
+  "fetched_at": "2026-12-03T11:01:00.082Z",
+  "last_success_at": "2026-12-03T11:01:00.082Z",
   "status": "fresh",
   "consecutive_failures": 0,
-  "feature_count": 191,
+  "feature_count": 193,
   "source_url": "https://maps.effis.emergency.copernicus.eu/effis?service=WFS&request=GetFeature&version=2.0.0&typeNames=ms:modis.ba.poly.season&outputFormat=geojson&bbox=41.8,-9.35,43.8,-6.7,urn:ogc:def:crs:EPSG::4326",
   "licence": "CC-BY-4.0",
   "attribution": "© Unión Europea, Copernicus EFFIS (JRC)",
-  "checksum": "sha256:3b4b9b0abc2864ae2efbf1c37d9df300c555bfad3be19f79e546c12a868d208c",
+  "checksum": "sha256:cfdcdb42364631ad3f9755bba18468d4da2707b01d148fd7f349f0e206249bd6",
   "last_error": null,
   "history": [
+    {
+      "at": "2026-12-03T11:01:00.082Z",
+      "ok": true
+    },
     {
       "at": "2026-12-02T09:02:26.045Z",
       "ok": true
@@ -30,10 +34,6 @@
     },
     {
       "at": "2026-11-26T23:07:59.219Z",
-      "ok": true
-    },
-    {
-      "at": "2026-11-25T22:48:28.639Z",
       "ok": true
     }
   ]
