@@ -1,10 +1,10 @@
 {
   "layer_id": "gasolineiras",
   "published_at": null,
-  "fetched_at": "2026-12-03T11:00:00.197Z",
+  "fetched_at": "2026-12-04T07:19:24.668Z",
   "last_success_at": "2026-12-02T09:01:43.185Z",
   "status": "stale",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "feature_count": 740,
   "source_url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12",
   "licence": "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html",
@@ -12,6 +12,11 @@
   "checksum": "sha256:72ae756b1feb5241de0b8a06744063991b99f9390e659b655dae7daa41fa8258",
   "last_error": "Failed after 4 attempts: HTTP 503 for https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12",
   "history": [
+    {
+      "at": "2026-12-04T07:19:24.668Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: HTTP 503 for https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12"
+    },
     {
       "at": "2026-12-03T11:00:00.197Z",
       "ok": false,
@@ -67,18 +72,6 @@
     },
     {
       "at": "2026-11-27T14:32:24.449Z",
-      "ok": true
-    },
-    {
-      "at": "2026-11-27T04:54:13.781Z",
-      "ok": true
-    },
-    {
-      "at": "2026-11-26T23:07:53.529Z",
-      "ok": true
-    },
-    {
-      "at": "2026-11-26T14:11:57.653Z",
       "ok": true
     }
   ]
