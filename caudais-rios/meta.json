@@ -1,17 +1,21 @@
 {
   "layer_id": "caudais-rios",
-  "published_at": "2026-12-05T21:10:00.000Z",
-  "fetched_at": "2026-12-06T02:31:53.547Z",
-  "last_success_at": "2026-12-05T21:27:21.951Z",
-  "status": "stale",
-  "consecutive_failures": 1,
+  "published_at": "2026-12-06T10:30:00.000Z",
+  "fetched_at": "2026-12-06T10:49:32.330Z",
+  "last_success_at": "2026-12-06T10:49:32.330Z",
+  "status": "fresh",
+  "consecutive_failures": 0,
   "feature_count": 89,
   "source_url": "https://servizos.meteogalicia.gal/mgafos/json/estadoActual.action",
   "licence": "https://www.meteogalicia.gal/web/aviso-legal",
   "attribution": "Datos: Augas de Galicia e MeteoGalicia (Xunta de Galicia). Datos non validados.",
-  "checksum": "sha256:b26d7a4d9fd4c5ce94b27b1d64ddcdea2bf2afae27396d07666f95b05f4212de",
-  "last_error": "anomalous drop: 14 features vs 89 last good",
+  "checksum": "sha256:06885f68c67f46da3a435f36cceb1939b514752b8e72c2082d6f2037f0aeaa67",
+  "last_error": null,
   "history": [
+    {
+      "at": "2026-12-06T10:49:32.330Z",
+      "ok": true
+    },
     {
       "at": "2026-12-06T02:31:53.547Z",
       "ok": false,
@@ -67,10 +71,6 @@
     },
     {
       "at": "2026-11-29T18:40:54.367Z",
-      "ok": true
-    },
-    {
-      "at": "2026-11-29T10:05:43.832Z",
       "ok": true
     }
   ]
