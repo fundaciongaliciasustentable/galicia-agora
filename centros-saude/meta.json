@@ -1,17 +1,22 @@
 {
   "layer_id": "centros-saude",
   "published_at": null,
-  "fetched_at": "2026-12-11T00:45:21.275Z",
+  "fetched_at": "2026-12-12T08:02:18.735Z",
   "last_success_at": "2026-12-11T00:45:21.275Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 556,
   "source_url": "https://extranet.sergas.es/sixsanweb/SIXSAN_WEB/proxyKml.ashx?SIXSAN_WEB_KML/MapServer/KmlServer?Composite=false&BBOX=-9.35,41.8,-6.7,43.8",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Xunta de Galicia. Consellería de Sanidade — Servizo Galego de Saúde (SERGAS)",
   "checksum": "sha256:1bdbecb3f2d0f063ef4c6b1ff514175ecbb2f6a75479405c2010f22e936c3e6f",
-  "last_error": null,
+  "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2026-12-12T08:02:18.735Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2026-12-11T00:45:21.275Z",
       "ok": true
@@ -30,10 +35,6 @@
     },
     {
       "at": "2026-12-05T21:28:18.148Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-04T16:07:19.212Z",
       "ok": true
     }
   ]

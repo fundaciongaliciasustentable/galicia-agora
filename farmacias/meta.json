@@ -1,17 +1,22 @@
 {
   "layer_id": "farmacias",
   "published_at": null,
-  "fetched_at": "2026-12-11T00:46:30.133Z",
+  "fetched_at": "2026-12-12T08:04:25.031Z",
   "last_success_at": "2026-12-11T00:46:30.133Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 1384,
   "source_url": "https://extranet.sergas.es/sixsanweb/SIXSAN_WEB/proxyKml.ashx?SIXSAN_WEB_KML/MapServer/KmlServer?Composite=false&BBOX=-9.35,41.8,-6.7,43.8",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Xunta de Galicia. Consellería de Sanidade — Servizo Galego de Saúde (SERGAS)",
   "checksum": "sha256:280f03eebeb5c347607b93f1f84007169e1e0687ca9cdd2f5c721344a73f7c4f",
-  "last_error": null,
+  "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2026-12-12T08:04:25.031Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2026-12-11T00:46:30.133Z",
       "ok": true
@@ -30,10 +35,6 @@
     },
     {
       "at": "2026-12-05T21:29:10.004Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-04T16:08:42.064Z",
       "ok": true
     }
   ]
