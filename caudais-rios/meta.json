@@ -1,17 +1,21 @@
 {
   "layer_id": "caudais-rios",
-  "published_at": "2026-12-12T23:30:00.000Z",
-  "fetched_at": "2026-12-12T23:42:29.316Z",
-  "last_success_at": "2026-12-12T23:42:29.316Z",
+  "published_at": "2026-12-13T10:10:00.000Z",
+  "fetched_at": "2026-12-13T10:22:48.081Z",
+  "last_success_at": "2026-12-13T10:22:48.081Z",
   "status": "fresh",
   "consecutive_failures": 0,
   "feature_count": 89,
   "source_url": "https://servizos.meteogalicia.gal/mgafos/json/estadoActual.action",
   "licence": "https://www.meteogalicia.gal/web/aviso-legal",
   "attribution": "Datos: Augas de Galicia e MeteoGalicia (Xunta de Galicia). Datos non validados.",
-  "checksum": "sha256:3d666266d7434d80165d7444659db1f6108125f77d5c7f27f0833681f0665ea1",
+  "checksum": "sha256:26650a966087ac80d79f68a8e574e6bc42e226a763b87ea20edd902617e271dc",
   "last_error": null,
   "history": [
+    {
+      "at": "2026-12-13T10:22:48.081Z",
+      "ok": true
+    },
     {
       "at": "2026-12-12T23:42:29.316Z",
       "ok": true
@@ -67,11 +71,6 @@
     {
       "at": "2026-12-06T10:49:32.330Z",
       "ok": true
-    },
-    {
-      "at": "2026-12-06T02:31:53.547Z",
-      "ok": false,
-      "error": "anomalous drop: 14 features vs 89 last good"
     }
   ]
 }

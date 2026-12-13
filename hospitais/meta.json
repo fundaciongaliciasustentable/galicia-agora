@@ -1,10 +1,10 @@
 {
   "layer_id": "hospitais",
   "published_at": null,
-  "fetched_at": "2026-12-12T08:03:29.094Z",
+  "fetched_at": "2026-12-13T10:28:19.201Z",
   "last_success_at": "2026-12-11T00:46:25.205Z",
   "status": "stale",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "feature_count": 83,
   "source_url": "https://extranet.sergas.es/sixsanweb/SIXSAN_WEB/proxyKml.ashx?SIXSAN_WEB_KML/MapServer/KmlServer?Composite=false&BBOX=-9.35,41.8,-6.7,43.8",
   "licence": "CC-BY-SA-4.0",
@@ -12,6 +12,11 @@
   "checksum": "sha256:b899c48981bfcd89ebf845c753a51a0cad8bdf46eee8fc2736bfe488770443cb",
   "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2026-12-13T10:28:19.201Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2026-12-12T08:03:29.094Z",
       "ok": false,
@@ -31,10 +36,6 @@
     },
     {
       "at": "2026-12-07T00:54:48.959Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-05T21:29:05.231Z",
       "ok": true
     }
   ]
