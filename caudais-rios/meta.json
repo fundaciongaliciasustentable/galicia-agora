@@ -1,10 +1,10 @@
 {
   "layer_id": "caudais-rios",
   "published_at": "2026-12-14T16:50:00.000Z",
-  "fetched_at": "2026-12-15T13:17:07.384Z",
+  "fetched_at": "2026-12-16T06:41:25.555Z",
   "last_success_at": "2026-12-14T17:08:37.533Z",
   "status": "stale",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "feature_count": 89,
   "source_url": "https://servizos.meteogalicia.gal/mgafos/json/estadoActual.action",
   "licence": "https://www.meteogalicia.gal/web/aviso-legal",
@@ -12,6 +12,11 @@
   "checksum": "sha256:8edc0142fd18d73983042c8bcb70b563a890f5a21ff8b3ada1e5e8ccbd9e110b",
   "last_error": "empty result (0 features)",
   "history": [
+    {
+      "at": "2026-12-16T06:41:25.555Z",
+      "ok": false,
+      "error": "empty result (0 features)"
+    },
     {
       "at": "2026-12-15T13:17:07.384Z",
       "ok": false,
@@ -51,14 +56,6 @@
     },
     {
       "at": "2026-12-09T18:19:25.591Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-09T04:29:49.002Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-08T19:56:11.192Z",
       "ok": true
     }
   ]
