@@ -1,10 +1,10 @@
 {
   "layer_id": "farmacias",
   "published_at": null,
-  "fetched_at": "2026-12-17T10:27:37.046Z",
+  "fetched_at": "2026-12-18T16:15:38.703Z",
   "last_success_at": "2026-12-11T00:46:30.133Z",
   "status": "stale",
-  "consecutive_failures": 5,
+  "consecutive_failures": 6,
   "feature_count": 1384,
   "source_url": "https://extranet.sergas.es/sixsanweb/SIXSAN_WEB/proxyKml.ashx?SIXSAN_WEB_KML/MapServer/KmlServer?Composite=false&BBOX=-9.35,41.8,-6.7,43.8",
   "licence": "CC-BY-SA-4.0",
@@ -12,6 +12,11 @@
   "checksum": "sha256:280f03eebeb5c347607b93f1f84007169e1e0687ca9cdd2f5c721344a73f7c4f",
   "last_error": "Not a ZIP/KMZ file (no end of central directory)",
   "history": [
+    {
+      "at": "2026-12-18T16:15:38.703Z",
+      "ok": false,
+      "error": "Not a ZIP/KMZ file (no end of central directory)"
+    },
     {
       "at": "2026-12-17T10:27:37.046Z",
       "ok": false,
@@ -36,10 +41,6 @@
       "at": "2026-12-12T08:04:25.031Z",
       "ok": false,
       "error": "Failed after 4 attempts: fetch failed"
-    },
-    {
-      "at": "2026-12-11T00:46:30.133Z",
-      "ok": true
     }
   ]
 }

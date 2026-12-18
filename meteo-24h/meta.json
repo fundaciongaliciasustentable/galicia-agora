@@ -1,17 +1,21 @@
 {
   "layer_id": "meteo-24h",
-  "published_at": "2026-12-18T10:00:00.000Z",
-  "fetched_at": "2026-12-18T10:06:42.700Z",
-  "last_success_at": "2026-12-18T10:06:42.700Z",
+  "published_at": "2026-12-19T01:00:00.000Z",
+  "fetched_at": "2026-12-18T16:16:21.436Z",
+  "last_success_at": "2026-12-18T16:16:21.436Z",
   "status": "fresh",
   "consecutive_failures": 0,
-  "feature_count": 151,
+  "feature_count": 150,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/observacion/ultimosHorariosEstacions.action",
   "licence": "https://www.meteogalicia.gal/web/aviso-legal",
   "attribution": "Fonte: MeteoGalicia (Xunta de Galicia), observación horaria.",
-  "checksum": "sha256:92d42e82ef762bfbee4f5a02b46c12f5927da2e52d07a9dd1d2d04b891cfa8b0",
+  "checksum": "sha256:bc98a9b7f059fc3df71f31fb20196ccdda60f7ff83973104217a6cc68ed01f81",
   "last_error": null,
   "history": [
+    {
+      "at": "2026-12-18T16:16:21.436Z",
+      "ok": true
+    },
     {
       "at": "2026-12-18T10:06:42.700Z",
       "ok": true
@@ -74,10 +78,6 @@
     },
     {
       "at": "2026-12-12T08:05:58.944Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-11T15:52:26.200Z",
       "ok": true
     }
   ]
