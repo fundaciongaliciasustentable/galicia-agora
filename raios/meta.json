@@ -1,17 +1,22 @@
 {
   "layer_id": "raios",
   "published_at": "2026-12-19T08:28:18.000Z",
-  "fetched_at": "2026-12-19T08:41:10.420Z",
+  "fetched_at": "2026-12-19T14:45:14.548Z",
   "last_success_at": "2026-12-19T08:41:10.420Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 37,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/observacion/jsonRaios.action",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Datos: MeteoGalicia (Xunta de Galicia)",
   "checksum": "sha256:3ae8af07aff7f9f583db1e1cd453d5d5f58487a89d1fb89553bd981abb0422ff",
-  "last_error": null,
+  "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2026-12-19T14:45:14.548Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2026-12-19T08:41:10.420Z",
       "ok": true
