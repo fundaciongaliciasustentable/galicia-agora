@@ -1,17 +1,21 @@
 {
   "layer_id": "calidade-aire",
-  "published_at": "2026-12-19T08:00:00.000Z",
-  "fetched_at": "2026-12-19T14:40:23.267Z",
-  "last_success_at": "2026-12-19T08:40:34.556Z",
-  "status": "stale",
-  "consecutive_failures": 1,
+  "published_at": "2026-12-19T18:00:00.000Z",
+  "fetched_at": "2026-12-19T18:51:24.798Z",
+  "last_success_at": "2026-12-19T18:51:24.798Z",
+  "status": "fresh",
+  "consecutive_failures": 0,
   "feature_count": 47,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/caire/jsonICAActual.action",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Datos: Rede de Calidade do Aire de Galicia, MeteoGalicia (Xunta de Galicia). Datos provisionais, non validados.",
-  "checksum": "sha256:38fcac90ec3ee7e664deb15600b56e780229c459984ea0f9fc11096221a1b573",
-  "last_error": "Failed after 4 attempts: fetch failed",
+  "checksum": "sha256:f90a1488419b625fa31f0c8ce90a86c3753a7defc318905c8ae9f9d9dbb5e919",
+  "last_error": null,
   "history": [
+    {
+      "at": "2026-12-19T18:51:24.798Z",
+      "ok": true
+    },
     {
       "at": "2026-12-19T14:40:23.267Z",
       "ok": false,
