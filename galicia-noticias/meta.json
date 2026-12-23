@@ -1,10 +1,10 @@
 {
   "layer_id": "galicia-noticias",
   "published_at": null,
-  "fetched_at": "2026-12-23T03:28:56.919Z",
+  "fetched_at": "2026-12-23T10:37:41.282Z",
   "last_success_at": null,
   "status": "failed",
-  "consecutive_failures": 169,
+  "consecutive_failures": 170,
   "feature_count": 0,
   "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
   "licence": "https://www.gdeltproject.org/about.html#termsofuse",
@@ -12,6 +12,11 @@
   "checksum": null,
   "last_error": "GDELT answered no concello this run",
   "history": [
+    {
+      "at": "2026-12-23T10:37:41.282Z",
+      "ok": false,
+      "error": "GDELT answered no concello this run"
+    },
     {
       "at": "2026-12-23T03:28:56.919Z",
       "ok": false,
@@ -171,11 +176,6 @@
       "at": "2026-12-16T17:33:49.506Z",
       "ok": false,
       "error": "GDELT answered no concello this run"
-    },
-    {
-      "at": "2026-12-16T06:43:35.206Z",
-      "ok": false,
-      "error": "Invalid time value"
     }
   ]
 }
