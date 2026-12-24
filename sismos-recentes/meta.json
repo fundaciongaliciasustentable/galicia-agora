@@ -1,17 +1,21 @@
 {
   "layer_id": "sismos-recentes",
   "published_at": "2026-12-24T01:16:05.148Z",
-  "fetched_at": "2026-12-24T02:31:50.726Z",
-  "last_success_at": "2026-12-24T02:31:50.726Z",
+  "fetched_at": "2026-12-24T09:22:08.557Z",
+  "last_success_at": "2026-12-24T09:22:08.557Z",
   "status": "fresh",
   "consecutive_failures": 0,
-  "feature_count": 29,
+  "feature_count": 27,
   "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?minlatitude=41.5&maxlatitude=44.5&minlongitude=-10.5&maxlongitude=-6.5&format=json&limit=500",
   "licence": "CC-BY-4.0",
   "attribution": "EMSC-CSEM / Instituto Geográfico Nacional (solucións IGN)",
-  "checksum": "sha256:736a63cc8a0b4f4a885a3c36857b466d5fef9efb046fbd50650a374c5a306f00",
+  "checksum": "sha256:cbce59ac1ee6e3890cf1b52f0c30d67cda3730c79c610465bbbd22ce78cd416b",
   "last_error": null,
   "history": [
+    {
+      "at": "2026-12-24T09:22:08.557Z",
+      "ok": true
+    },
     {
       "at": "2026-12-24T02:31:50.726Z",
       "ok": true
@@ -142,10 +146,6 @@
     },
     {
       "at": "2026-12-17T10:29:20.058Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T03:31:09.463Z",
       "ok": true
     }
   ]
