@@ -1,17 +1,22 @@
 {
   "layer_id": "comercio-servizos-osm",
   "published_at": "2026-12-23T21:21:27Z",
-  "fetched_at": "2026-12-24T09:20:27.871Z",
+  "fetched_at": "2026-12-25T15:43:53.543Z",
   "last_success_at": "2026-12-24T09:20:27.871Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 28554,
   "source_url": "https://download.geofabrik.de/europe/spain/galicia-latest.osm.pbf",
   "licence": "ODbL-1.0",
   "attribution": "© Colaboradores de OpenStreetMap",
   "checksum": "sha256:7605e290ac54be31c4c075cb8af54c110bbb161bb519d81f66d108423a4a7899",
-  "last_error": null,
+  "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2026-12-25T15:43:53.543Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2026-12-24T09:20:27.871Z",
       "ok": true
@@ -35,10 +40,6 @@
     },
     {
       "at": "2026-12-18T16:14:29.458Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-17T10:25:03.411Z",
       "ok": true
     }
   ]
