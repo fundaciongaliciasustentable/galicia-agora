@@ -1,17 +1,21 @@
 {
   "layer_id": "aire-24h",
-  "published_at": "2026-12-26T13:00:00.000Z",
-  "fetched_at": "2026-12-26T13:46:37.870Z",
-  "last_success_at": "2026-12-26T13:46:37.870Z",
+  "published_at": "2026-12-26T18:00:00.000Z",
+  "fetched_at": "2026-12-26T18:27:26.924Z",
+  "last_success_at": "2026-12-26T18:27:26.924Z",
   "status": "fresh",
   "consecutive_failures": 0,
   "feature_count": 47,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/caire/jsonEvolucionIcaEstacion.action",
   "licence": "https://abertos.xunta.gal/condicions-de-uso",
   "attribution": "Fonte: Rede de Calidade do Aire de Galicia (MeteoGalicia, Xunta de Galicia). Datos en tempo real sen validar.",
-  "checksum": "sha256:5b85927f94e596a40dde9d46e24f3ef1f5263a9dba1643a3f0e63c518ff6d0ad",
+  "checksum": "sha256:3bc0e32c4ea645a05963e7a4fbf07eded58b43c97884f61d9926b08864dc2ae2",
   "last_error": null,
   "history": [
+    {
+      "at": "2026-12-26T18:27:26.924Z",
+      "ok": true
+    },
     {
       "at": "2026-12-26T13:46:37.870Z",
       "ok": true
@@ -135,11 +139,6 @@
     {
       "at": "2026-12-19T18:47:31.199Z",
       "ok": true
-    },
-    {
-      "at": "2026-12-19T14:38:30.108Z",
-      "ok": false,
-      "error": "Failed after 4 attempts: fetch failed"
     }
   ]
 }
