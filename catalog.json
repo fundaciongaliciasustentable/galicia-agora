@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:16:22.571Z",
+  "generated_at": "2026-12-27T01:35:18.627Z",
   "layers": [
     {
       "id": "aeroportos",
@@ -144,18 +144,22 @@
       },
       "meta": {
         "layer_id": "aire-24h",
-        "published_at": "2026-12-26T21:00:00.000Z",
-        "fetched_at": "2026-12-26T22:14:42.543Z",
-        "last_success_at": "2026-12-26T22:14:42.543Z",
+        "published_at": "2026-12-27T01:00:00.000Z",
+        "fetched_at": "2026-12-27T01:33:31.818Z",
+        "last_success_at": "2026-12-27T01:33:31.818Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 47,
         "source_url": "https://servizos.meteogalicia.gal/mgrss/caire/jsonEvolucionIcaEstacion.action",
         "licence": "https://abertos.xunta.gal/condicions-de-uso",
         "attribution": "Fonte: Rede de Calidade do Aire de Galicia (MeteoGalicia, Xunta de Galicia). Datos en tempo real sen validar.",
-        "checksum": "sha256:3c6a31a460629ddf40e4297226d76c49c54ca8816b50c691eac8e4f17ce06137",
+        "checksum": "sha256:f2701c8be6c9375da0e76cec81a1bb97e04ec382550b141e18cfed7af6d6edbc",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:33:31.818Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:14:42.543Z",
             "ok": true
@@ -274,10 +278,6 @@
           },
           {
             "at": "2026-12-20T04:47:25.918Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:04:53.983Z",
             "ok": true
           }
         ],
@@ -570,9 +570,9 @@
       },
       "meta": {
         "layer_id": "avisos-aemet",
-        "published_at": "2026-12-25T22:50:01.000Z",
-        "fetched_at": "2026-12-26T22:15:21.265Z",
-        "last_success_at": "2026-12-26T22:15:21.265Z",
+        "published_at": "2026-12-26T22:50:01.000Z",
+        "fetched_at": "2026-12-27T01:34:06.220Z",
+        "last_success_at": "2026-12-27T01:34:06.220Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 0,
@@ -582,6 +582,10 @@
         "checksum": "sha256:ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:06.220Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:21.265Z",
             "ok": true
@@ -701,10 +705,6 @@
           {
             "at": "2026-12-20T04:47:57.364Z",
             "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:30.350Z",
-            "ok": true
           }
         ],
         "alert": false
@@ -768,8 +768,8 @@
       "meta": {
         "layer_id": "avisos-meteogalicia",
         "published_at": null,
-        "fetched_at": "2026-12-26T22:15:21.606Z",
-        "last_success_at": "2026-12-26T22:15:21.606Z",
+        "fetched_at": "2026-12-27T01:34:06.464Z",
+        "last_success_at": "2026-12-27T01:34:06.464Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 313,
@@ -779,6 +779,10 @@
         "checksum": "sha256:6aa0f159d2193193ea8c2672857212feb274c9a7a8a364f924c382d5e642d942",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:06.464Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:21.606Z",
             "ok": true
@@ -897,10 +901,6 @@
           },
           {
             "at": "2026-12-20T04:47:58.128Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:31.187Z",
             "ok": true
           }
         ],
@@ -1029,18 +1029,22 @@
       },
       "meta": {
         "layer_id": "bicis-arteixo",
-        "published_at": "2026-12-26T22:15:09.000Z",
-        "fetched_at": "2026-12-26T22:15:21.959Z",
-        "last_success_at": "2026-12-26T22:15:21.959Z",
+        "published_at": "2026-12-27T01:33:23.000Z",
+        "fetched_at": "2026-12-27T01:34:06.697Z",
+        "last_success_at": "2026-12-27T01:34:06.697Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 15,
         "source_url": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_aa/gbfs.json",
         "licence": "CC0-1.0",
         "attribution": "Datos: biciArteixo / nextbike (CC0)",
-        "checksum": "sha256:a35bdf7bf302ae6f1a98aeb89a255a92a3a5a8435ccaf7d6bb00254d25e6a00a",
+        "checksum": "sha256:f796232394eb25eb94653d1272982055bdcf7e27c35e705695c63a76202adb78",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:06.697Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:21.959Z",
             "ok": true
@@ -1159,10 +1163,6 @@
           },
           {
             "at": "2026-12-20T04:47:58.991Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:32.249Z",
             "ok": true
           }
         ],
@@ -1311,18 +1311,22 @@
       },
       "meta": {
         "layer_id": "calidade-aire",
-        "published_at": "2026-12-26T21:00:00.000Z",
-        "fetched_at": "2026-12-26T22:15:22.845Z",
-        "last_success_at": "2026-12-26T22:15:22.845Z",
+        "published_at": "2026-12-27T01:00:00.000Z",
+        "fetched_at": "2026-12-27T01:34:07.252Z",
+        "last_success_at": "2026-12-27T01:34:07.252Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 47,
         "source_url": "https://servizos.meteogalicia.gal/mgrss/caire/jsonICAActual.action",
         "licence": "CC-BY-SA-4.0",
         "attribution": "Datos: Rede de Calidade do Aire de Galicia, MeteoGalicia (Xunta de Galicia). Datos provisionais, non validados.",
-        "checksum": "sha256:759cabd1af86aec35d2293f131a94273e943174486426626a27cba0f04e7dcd0",
+        "checksum": "sha256:3d52c9826d26cfea4dae7de2f60a06da3b8912a9987cbf63e11120a89166c6d2",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:07.252Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:22.845Z",
             "ok": true
@@ -1442,10 +1446,6 @@
           {
             "at": "2026-12-20T04:47:59.573Z",
             "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:32.909Z",
-            "ok": true
           }
         ],
         "alert": false
@@ -1500,18 +1500,22 @@
       },
       "meta": {
         "layer_id": "caudais-rios",
-        "published_at": "2026-12-26T22:00:00.000Z",
-        "fetched_at": "2026-12-26T22:15:23.919Z",
-        "last_success_at": "2026-12-26T22:15:23.919Z",
+        "published_at": "2026-12-27T01:20:00.000Z",
+        "fetched_at": "2026-12-27T01:34:08.026Z",
+        "last_success_at": "2026-12-27T01:34:08.026Z",
         "status": "fresh",
         "consecutive_failures": 0,
-        "feature_count": 88,
+        "feature_count": 89,
         "source_url": "https://servizos.meteogalicia.gal/mgafos/json/estadoActual.action",
         "licence": "https://www.meteogalicia.gal/web/aviso-legal",
         "attribution": "Datos: Augas de Galicia e MeteoGalicia (Xunta de Galicia). Datos non validados.",
-        "checksum": "sha256:d875dddf1a02559742d5ff841a68f6ecd50375e80c80c4172e7755cdd005b3d5",
+        "checksum": "sha256:c9c016bc5d57e895ce89bbfecdfce2c9a6d0e6606bba2747566fc49fc3f463d4",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:08.026Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:23.919Z",
             "ok": true
@@ -1630,10 +1634,6 @@
           },
           {
             "at": "2026-12-20T04:47:59.924Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:33.374Z",
             "ok": true
           }
         ],
@@ -2845,18 +2845,22 @@
       },
       "meta": {
         "layer_id": "estacions-meteo",
-        "published_at": "2026-12-26T22:00:00.000Z",
-        "fetched_at": "2026-12-26T22:15:24.282Z",
-        "last_success_at": "2026-12-26T22:15:24.282Z",
+        "published_at": "2026-12-27T01:20:00.000Z",
+        "fetched_at": "2026-12-27T01:34:08.272Z",
+        "last_success_at": "2026-12-27T01:34:08.272Z",
         "status": "fresh",
         "consecutive_failures": 0,
-        "feature_count": 164,
+        "feature_count": 163,
         "source_url": "https://servizos.meteogalicia.gal/mgrss/observacion/ultimos10minEstacionsMeteo.action",
         "licence": "CC-BY-SA-4.0",
         "attribution": "Datos: MeteoGalicia (Xunta de Galicia)",
-        "checksum": "sha256:a64c83e904cbe7f318e4befbb60a5d4faca1aba369bc70fa34725e122410e094",
+        "checksum": "sha256:2dd32446116dd2402440bfe94e0ca1fb8830db7beae7f9accade60a09334f2ba",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:08.272Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:24.282Z",
             "ok": true
@@ -2975,10 +2979,6 @@
           },
           {
             "at": "2026-12-20T04:48:00.161Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:33.683Z",
             "ok": true
           }
         ],
@@ -3298,8 +3298,8 @@
       "meta": {
         "layer_id": "focos-calor",
         "published_at": null,
-        "fetched_at": "2026-12-26T22:15:25.310Z",
-        "last_success_at": "2026-12-26T22:15:25.310Z",
+        "fetched_at": "2026-12-27T01:34:08.924Z",
+        "last_success_at": "2026-12-27T01:34:08.924Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 0,
@@ -3309,6 +3309,10 @@
         "checksum": "sha256:ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:08.924Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:25.310Z",
             "ok": true
@@ -3428,10 +3432,6 @@
           },
           {
             "at": "2026-12-20T04:48:00.810Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:05:34.551Z",
             "ok": true
           }
         ],
@@ -3777,10 +3777,10 @@
       "meta": {
         "layer_id": "galicia-noticias",
         "published_at": null,
-        "fetched_at": "2026-12-26T22:15:26.318Z",
+        "fetched_at": "2026-12-27T01:34:09.238Z",
         "last_success_at": null,
         "status": "failed",
-        "consecutive_failures": 185,
+        "consecutive_failures": 186,
         "feature_count": 0,
         "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
         "licence": "https://www.gdeltproject.org/about.html#termsofuse",
@@ -3788,6 +3788,11 @@
         "checksum": null,
         "last_error": "GDELT answered no concello this run",
         "history": [
+          {
+            "at": "2026-12-27T01:34:09.238Z",
+            "ok": false,
+            "error": "GDELT answered no concello this run"
+          },
           {
             "at": "2026-12-26T22:15:26.318Z",
             "ok": false,
@@ -3937,11 +3942,6 @@
             "at": "2026-12-20T04:48:01.205Z",
             "ok": false,
             "error": "GDELT answered no concello this run"
-          },
-          {
-            "at": "2026-12-20T00:05:35.317Z",
-            "ok": false,
-            "error": "GDELT answered no concello this run"
           }
         ],
         "alert": true
@@ -4001,10 +4001,10 @@
       "meta": {
         "layer_id": "gasolineiras",
         "published_at": null,
-        "fetched_at": "2026-12-26T22:15:36.537Z",
+        "fetched_at": "2026-12-27T01:34:19.711Z",
         "last_success_at": "2026-12-02T09:01:43.185Z",
         "status": "stale",
-        "consecutive_failures": 75,
+        "consecutive_failures": 76,
         "feature_count": 740,
         "source_url": "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12",
         "licence": "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html",
@@ -4012,6 +4012,11 @@
         "checksum": "sha256:72ae756b1feb5241de0b8a06744063991b99f9390e659b655dae7daa41fa8258",
         "last_error": "Failed after 4 attempts: HTTP 503 for https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12",
         "history": [
+          {
+            "at": "2026-12-27T01:34:19.711Z",
+            "ok": false,
+            "error": "Failed after 4 attempts: HTTP 503 for https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12"
+          },
           {
             "at": "2026-12-26T22:15:36.537Z",
             "ok": false,
@@ -4159,11 +4164,6 @@
           },
           {
             "at": "2026-12-20T04:48:12.480Z",
-            "ok": false,
-            "error": "Failed after 4 attempts: HTTP 503 for https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12"
-          },
-          {
-            "at": "2026-12-20T00:05:48.149Z",
             "ok": false,
             "error": "Failed after 4 attempts: HTTP 503 for https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroCCAA/12"
           }
@@ -5373,18 +5373,22 @@
       },
       "meta": {
         "layer_id": "meteo-24h",
-        "published_at": "2026-12-26T22:00:00.000Z",
-        "fetched_at": "2026-12-26T22:15:53.418Z",
-        "last_success_at": "2026-12-26T22:15:53.418Z",
+        "published_at": "2026-12-27T01:00:00.000Z",
+        "fetched_at": "2026-12-27T01:34:35.531Z",
+        "last_success_at": "2026-12-27T01:34:35.531Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 152,
         "source_url": "https://servizos.meteogalicia.gal/mgrss/observacion/ultimosHorariosEstacions.action",
         "licence": "https://www.meteogalicia.gal/web/aviso-legal",
         "attribution": "Fonte: MeteoGalicia (Xunta de Galicia), observación horaria.",
-        "checksum": "sha256:e1adcd7f8d1af3a6cdd0cf6f474123b1c4a9d8ef118c3fe837dacb7731545a91",
+        "checksum": "sha256:7b0a9d51d01d8a203c577b5be3089a82c4e7cc739c25cde7d3f9d655fcbd40bf",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:34:35.531Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:15:53.418Z",
             "ok": true
@@ -5503,10 +5507,6 @@
           },
           {
             "at": "2026-12-20T04:48:28.324Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:04.487Z",
             "ok": true
           }
         ],
@@ -6966,8 +6966,8 @@
       "meta": {
         "layer_id": "raios",
         "published_at": null,
-        "fetched_at": "2026-12-26T22:16:06.455Z",
-        "last_success_at": "2026-12-26T22:16:06.455Z",
+        "fetched_at": "2026-12-27T01:35:10.488Z",
+        "last_success_at": "2026-12-27T01:35:10.488Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 0,
@@ -6977,6 +6977,10 @@
         "checksum": "sha256:ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:35:10.488Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:16:06.455Z",
             "ok": true
@@ -7095,10 +7099,6 @@
           },
           {
             "at": "2026-12-20T04:48:29.848Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:06.630Z",
             "ok": true
           }
         ],
@@ -7551,8 +7551,8 @@
       "meta": {
         "layer_id": "sismos-recentes",
         "published_at": "2026-12-26T14:42:25.350Z",
-        "fetched_at": "2026-12-26T22:16:06.655Z",
-        "last_success_at": "2026-12-26T22:16:06.655Z",
+        "fetched_at": "2026-12-27T01:35:10.857Z",
+        "last_success_at": "2026-12-27T01:35:10.857Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 22,
@@ -7562,6 +7562,10 @@
         "checksum": "sha256:2f3797a26a801b39d2b0ee1bb2278ef8009d23b6880712cbd480ec28bc62aa7c",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:35:10.857Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:16:06.655Z",
             "ok": true
@@ -7680,10 +7684,6 @@
           },
           {
             "at": "2026-12-20T04:48:30.082Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:06.942Z",
             "ok": true
           }
         ],
@@ -7808,18 +7808,22 @@
       },
       "meta": {
         "layer_id": "trafico-balizas-v16",
-        "published_at": "2026-12-26T22:15:16.028Z",
-        "fetched_at": "2026-12-26T22:16:08.065Z",
-        "last_success_at": "2026-12-26T22:16:08.065Z",
+        "published_at": "2026-12-27T01:34:16.078Z",
+        "fetched_at": "2026-12-27T01:35:12.067Z",
+        "last_success_at": "2026-12-27T01:35:12.067Z",
         "status": "fresh",
         "consecutive_failures": 0,
-        "feature_count": 7,
+        "feature_count": 1,
         "source_url": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
         "licence": "https://nap.dgt.es/es/dataset/incidencias-dgt-datex2-v3-7",
         "attribution": "Fonte: DGT, Punto de Acceso Nacional de Tráfico",
-        "checksum": "sha256:64e3df78528c5e56e2ae45f47336dc8e1c7ac8ab32ea57b18da03d7765c9c09f",
+        "checksum": "sha256:489e41bab372358ae812be63367f9486de65c152efbdab9fed531800ae18d3c5",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:35:12.067Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:16:08.065Z",
             "ok": true
@@ -7939,10 +7943,6 @@
           {
             "at": "2026-12-20T04:48:30.981Z",
             "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:08.424Z",
-            "ok": true
           }
         ],
         "alert": false
@@ -8003,18 +8003,22 @@
       },
       "meta": {
         "layer_id": "trafico-incidencias",
-        "published_at": "2026-12-26T22:15:16.028Z",
-        "fetched_at": "2026-12-26T22:16:08.606Z",
-        "last_success_at": "2026-12-26T22:16:08.606Z",
+        "published_at": "2026-12-27T01:34:16.078Z",
+        "fetched_at": "2026-12-27T01:35:12.339Z",
+        "last_success_at": "2026-12-27T01:35:12.339Z",
         "status": "fresh",
         "consecutive_failures": 0,
-        "feature_count": 46,
+        "feature_count": 43,
         "source_url": "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml",
         "licence": "https://nap.dgt.es/es/dataset/incidencias-dgt-datex2-v3-7",
         "attribution": "Fonte: DGT, Punto de Acceso Nacional de Tráfico",
-        "checksum": "sha256:97fae73befb4c97f84ff5f040268ddea47539b840e5ebfae0d07f35103a202c9",
+        "checksum": "sha256:6eebc0e5e0581d431fb6cfa3bb9e6c96c8003f599c5516d02f1065b0afafe5c7",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:35:12.339Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:16:08.606Z",
             "ok": true
@@ -8133,10 +8137,6 @@
           },
           {
             "at": "2026-12-20T04:48:31.438Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:08.658Z",
             "ok": true
           }
         ],
@@ -8294,17 +8294,22 @@
       "meta": {
         "layer_id": "tren",
         "published_at": "2026-12-26T21:15:56.000Z",
-        "fetched_at": "2026-12-26T22:16:08.656Z",
+        "fetched_at": "2026-12-27T01:35:12.424Z",
         "last_success_at": "2026-12-26T22:16:08.656Z",
-        "status": "fresh",
-        "consecutive_failures": 0,
+        "status": "stale",
+        "consecutive_failures": 1,
         "feature_count": 6,
         "source_url": "https://gtfsrt.renfe.com/vehicle_positions_LD.json",
         "licence": "CC-BY-4.0",
         "attribution": "Origen de los datos: Renfe Operadora",
         "checksum": "sha256:9226ab383d45070e3364dedffef49d5c9911c0ac148cd8e52a99e1a2b2d38bb1",
-        "last_error": null,
+        "last_error": "Renfe ld: unexpected GTFS-RT JSON (no header/entity)",
         "history": [
+          {
+            "at": "2026-12-27T01:35:12.424Z",
+            "ok": false,
+            "error": "Renfe ld: unexpected GTFS-RT JSON (no header/entity)"
+          },
           {
             "at": "2026-12-26T22:16:08.656Z",
             "ok": true
@@ -8429,13 +8434,9 @@
           {
             "at": "2026-12-20T04:48:31.512Z",
             "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:08.741Z",
-            "ok": true
           }
         ],
-        "alert": false
+        "alert": true
       }
     },
     {
@@ -8483,8 +8484,8 @@
       "meta": {
         "layer_id": "vento-wrf",
         "published_at": "2026-12-26T12:00:00.000Z",
-        "fetched_at": "2026-12-26T22:16:10.200Z",
-        "last_success_at": "2026-12-26T22:16:10.200Z",
+        "fetched_at": "2026-12-27T01:35:13.120Z",
+        "last_success_at": "2026-12-27T01:35:13.120Z",
         "status": "fresh",
         "consecutive_failures": 0,
         "feature_count": 1,
@@ -8494,6 +8495,10 @@
         "checksum": "sha256:e80d62af71f4198ae3ac09cfa9a85b816553b7c196d1f8db314f942a56bb56bc",
         "last_error": null,
         "history": [
+          {
+            "at": "2026-12-27T01:35:13.120Z",
+            "ok": true
+          },
           {
             "at": "2026-12-26T22:16:10.200Z",
             "ok": true
@@ -8608,10 +8613,6 @@
           },
           {
             "at": "2026-12-20T04:48:32.421Z",
-            "ok": true
-          },
-          {
-            "at": "2026-12-20T00:06:09.644Z",
             "ok": true
           }
         ],
