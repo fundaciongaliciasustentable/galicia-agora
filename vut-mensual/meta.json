@@ -1,20 +1,21 @@
 {
   "layer_id": "vut-mensual",
   "published_at": null,
-  "fetched_at": "2026-12-21T07:52:08.413Z",
+  "fetched_at": "2026-12-28T10:20:32.362Z",
   "last_success_at": "2026-12-21T07:52:08.413Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 313,
   "source_url": "https://descargascdn.xunta.gal/interno/smarxa/REAT_Serie_Mensual.csv",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Fonte: Turismo de Galicia, Rexistro de Empresas e Actividades Turísticas (REAT), serie mensual, CC BY-SA 4.0. Poboación: INE, censo de 2021. Cálculo propio da Fundación Galicia Sustentable.",
   "checksum": "sha256:2d5ef3cf264896782b669bcedceeb9950d4a9ed330054f06f494d0605a3fee2d",
-  "last_error": null,
+  "last_error": "HTTP 403 for https://descargascdn.xunta.gal/interno/smarxa/REAT_Serie_Mensual.csv",
   "history": [
     {
-      "at": "2026-12-21T07:52:08.413Z",
-      "ok": true
+      "at": "2026-12-28T10:20:32.362Z",
+      "ok": false,
+      "error": "HTTP 403 for https://descargascdn.xunta.gal/interno/smarxa/REAT_Serie_Mensual.csv"
     }
   ]
 }
