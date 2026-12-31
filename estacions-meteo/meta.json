@@ -1,17 +1,21 @@
 {
   "layer_id": "estacions-meteo",
-  "published_at": "2026-12-30T06:20:00.000Z",
-  "fetched_at": "2026-12-31T08:17:20.594Z",
-  "last_success_at": "2026-12-30T06:36:37.893Z",
-  "status": "stale",
-  "consecutive_failures": 4,
-  "feature_count": 162,
+  "published_at": "2026-12-31T16:20:00.000Z",
+  "fetched_at": "2026-12-31T16:30:29.271Z",
+  "last_success_at": "2026-12-31T16:30:29.271Z",
+  "status": "fresh",
+  "consecutive_failures": 0,
+  "feature_count": 166,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/observacion/ultimos10minEstacionsMeteo.action",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Datos: MeteoGalicia (Xunta de Galicia)",
-  "checksum": "sha256:698b88d9b7401115ef072cadb533720b0f01cb54a53d872083bf96d491d741e3",
-  "last_error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "checksum": "sha256:e4cec70c9b3c54725cee765189f1b21b5bee487fbcc4b34550bab331bed8b7d9",
+  "last_error": null,
   "history": [
+    {
+      "at": "2026-12-31T16:30:29.271Z",
+      "ok": true
+    },
     {
       "at": "2026-12-31T08:17:20.594Z",
       "ok": false,
@@ -128,10 +132,6 @@
     },
     {
       "at": "2026-12-24T16:35:44.779Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-24T09:20:40.201Z",
       "ok": true
     }
   ]
