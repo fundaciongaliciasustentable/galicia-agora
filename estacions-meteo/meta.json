@@ -1,10 +1,10 @@
 {
   "layer_id": "estacions-meteo",
   "published_at": "2026-12-30T06:20:00.000Z",
-  "fetched_at": "2026-12-30T20:56:16.473Z",
+  "fetched_at": "2026-12-31T01:34:17.446Z",
   "last_success_at": "2026-12-30T06:36:37.893Z",
   "status": "stale",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "feature_count": 162,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/observacion/ultimos10minEstacionsMeteo.action",
   "licence": "CC-BY-SA-4.0",
@@ -12,6 +12,11 @@
   "checksum": "sha256:698b88d9b7401115ef072cadb533720b0f01cb54a53d872083bf96d491d741e3",
   "last_error": "empty result (0 features)",
   "history": [
+    {
+      "at": "2026-12-31T01:34:17.446Z",
+      "ok": false,
+      "error": "empty result (0 features)"
+    },
     {
       "at": "2026-12-30T20:56:16.473Z",
       "ok": false,
@@ -126,10 +131,6 @@
     },
     {
       "at": "2026-12-24T02:31:21.355Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-23T22:09:24.105Z",
       "ok": true
     }
   ]

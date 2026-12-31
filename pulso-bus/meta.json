@@ -1,17 +1,22 @@
 {
   "layer_id": "pulso-bus",
   "published_at": "2026-12-25T09:35:15.000Z",
-  "fetched_at": "2026-12-30T00:16:44.353Z",
+  "fetched_at": "2026-12-31T01:37:06.162Z",
   "last_success_at": "2026-12-30T00:16:44.353Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 7374,
   "source_url": "https://nap.transportes.gob.es/api/Fichero/download/1584",
   "licence": "https://nap.transportes.gob.es/licencia-datos",
   "attribution": "Fonte: Xunta de Galicia, vía Punto de Acceso Nacional (MITRAMS). Powered by MITRAMS. Traxectorias: cálculo propio da Fundación Galicia Sustentable.",
   "checksum": "sha256:c1f5116a1432e03f6d6003bb49488866e6391ca07432f899330dcd0c00b93cd0",
-  "last_error": null,
+  "last_error": "anomalous drop: 2711 features vs 7374 last good",
   "history": [
+    {
+      "at": "2026-12-31T01:37:06.162Z",
+      "ok": false,
+      "error": "anomalous drop: 2711 features vs 7374 last good"
+    },
     {
       "at": "2026-12-30T00:16:44.353Z",
       "ok": true
@@ -34,10 +39,6 @@
     },
     {
       "at": "2026-12-24T09:21:30.355Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-23T03:29:56.116Z",
       "ok": true
     }
   ]
