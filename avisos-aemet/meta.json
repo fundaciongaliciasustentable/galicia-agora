@@ -1,17 +1,21 @@
 {
   "layer_id": "avisos-aemet",
-  "published_at": "2026-12-31T22:50:01.000Z",
-  "fetched_at": "2027-01-01T02:43:03.055Z",
-  "last_success_at": "2027-01-01T02:43:03.055Z",
+  "published_at": "2027-01-01T07:24:16.000Z",
+  "fetched_at": "2027-01-01T10:13:44.209Z",
+  "last_success_at": "2027-01-01T10:13:44.209Z",
   "status": "fresh",
   "consecutive_failures": 0,
-  "feature_count": 40,
+  "feature_count": 39,
   "source_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAC71_ATOM.xml",
   "licence": "https://www.aemet.es/es/nota_legal",
   "attribution": "© AEMET. Información elaborada pola Axencia Estatal de Meteoroloxía",
-  "checksum": "sha256:020287d5e1d7904ae74c5e0c7c2b383c19adbb0e8fcb5d2e0c678b5adf2ff406",
+  "checksum": "sha256:90b317214d68b5ad6a6bfb000a4c50f383c52b0ed947773b2a117e8b55767930",
   "last_error": null,
   "history": [
+    {
+      "at": "2027-01-01T10:13:44.209Z",
+      "ok": true
+    },
     {
       "at": "2027-01-01T02:43:03.055Z",
       "ok": true
@@ -118,10 +122,6 @@
     },
     {
       "at": "2026-12-25T15:43:05.126Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T08:03:47.097Z",
       "ok": true
     }
   ]
