@@ -1,17 +1,22 @@
 {
   "layer_id": "avisos-meteogalicia",
   "published_at": "2026-12-31T23:00:00.000Z",
-  "fetched_at": "2027-01-01T10:13:44.872Z",
+  "fetched_at": "2027-01-01T18:18:36.108Z",
   "last_success_at": "2027-01-01T10:13:44.872Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 313,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/predicion/adversos/jsonConcellosNivelMax.action",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Datos: MeteoGalicia (Xunta de Galicia)",
   "checksum": "sha256:f307eaf3d407f0b1b623afe256eeb281bea1f54c5047ed637f770d2761798482",
-  "last_error": null,
+  "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2027-01-01T18:18:36.108Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2027-01-01T10:13:44.872Z",
       "ok": true
@@ -118,10 +123,6 @@
     },
     {
       "at": "2026-12-25T20:51:40.525Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T15:43:05.439Z",
       "ok": true
     }
   ]

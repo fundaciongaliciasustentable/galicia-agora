@@ -1,17 +1,22 @@
 {
   "layer_id": "calidade-aire",
   "published_at": "2027-01-01T09:00:00.000Z",
-  "fetched_at": "2027-01-01T10:13:47.459Z",
+  "fetched_at": "2027-01-01T18:19:33.068Z",
   "last_success_at": "2027-01-01T10:13:47.459Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 47,
   "source_url": "https://servizos.meteogalicia.gal/mgrss/caire/jsonICAActual.action",
   "licence": "CC-BY-SA-4.0",
   "attribution": "Datos: Rede de Calidade do Aire de Galicia, MeteoGalicia (Xunta de Galicia). Datos provisionais, non validados.",
   "checksum": "sha256:6956d9baa823ae6e11027c478531dc1c8ce35e3af8d4d6c31d824e84c5cb1370",
-  "last_error": null,
+  "last_error": "Failed after 4 attempts: fetch failed",
   "history": [
+    {
+      "at": "2027-01-01T18:19:33.068Z",
+      "ok": false,
+      "error": "Failed after 4 attempts: fetch failed"
+    },
     {
       "at": "2027-01-01T10:13:47.459Z",
       "ok": true
@@ -118,10 +123,6 @@
     },
     {
       "at": "2026-12-25T20:51:41.333Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T15:43:28.463Z",
       "ok": true
     }
   ]
