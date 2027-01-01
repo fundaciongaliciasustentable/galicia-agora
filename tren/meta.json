@@ -1,17 +1,22 @@
 {
   "layer_id": "tren",
   "published_at": "2026-12-31T21:07:13.000Z",
-  "fetched_at": "2026-12-31T22:07:25.862Z",
+  "fetched_at": "2027-01-01T02:48:21.011Z",
   "last_success_at": "2026-12-31T22:07:25.862Z",
-  "status": "fresh",
-  "consecutive_failures": 0,
+  "status": "stale",
+  "consecutive_failures": 1,
   "feature_count": 2,
   "source_url": "https://gtfsrt.renfe.com/vehicle_positions_LD.json",
   "licence": "CC-BY-4.0",
   "attribution": "Origen de los datos: Renfe Operadora",
   "checksum": "sha256:9532a28a616d046342dc8c304829db45123aafc025ffb696d9584d2cac3b86bf",
-  "last_error": null,
+  "last_error": "Renfe ld: unexpected GTFS-RT JSON (no header/entity)",
   "history": [
+    {
+      "at": "2027-01-01T02:48:21.011Z",
+      "ok": false,
+      "error": "Renfe ld: unexpected GTFS-RT JSON (no header/entity)"
+    },
     {
       "at": "2026-12-31T22:07:25.862Z",
       "ok": true
@@ -125,11 +130,6 @@
     {
       "at": "2026-12-25T08:04:37.469Z",
       "ok": true
-    },
-    {
-      "at": "2026-12-25T01:33:24.505Z",
-      "ok": false,
-      "error": "Renfe ld: unexpected GTFS-RT JSON (no header/entity)"
     }
   ]
 }
