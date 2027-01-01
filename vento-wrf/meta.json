@@ -1,17 +1,21 @@
 {
   "layer_id": "vento-wrf",
-  "published_at": "2027-01-01T00:00:00.000Z",
-  "fetched_at": "2027-01-01T18:24:59.124Z",
-  "last_success_at": "2027-01-01T10:17:47.261Z",
-  "status": "stale",
-  "consecutive_failures": 1,
+  "published_at": "2027-01-01T12:00:00.000Z",
+  "fetched_at": "2027-01-01T23:48:23.109Z",
+  "last_success_at": "2027-01-01T23:48:23.109Z",
+  "status": "fresh",
+  "consecutive_failures": 0,
   "feature_count": 1,
   "source_url": "https://thredds.meteogalicia.gal/thredds/catalog/wrf_2d_04km/fmrc/files/catalog.xml",
   "licence": "https://www.meteogalicia.gal/web/aviso-legal",
   "attribution": "Fonte: MeteoGalicia e Consellería de Medio Ambiente e Cambio Climático (Xunta de Galicia), predición do modelo WRF. Remostraxe: Fundación Galicia Sustentable.",
-  "checksum": "sha256:dfa3c5a5ea181d6133010a9259d2c6beb1181cf74ecae31bbe2f8539595add46",
-  "last_error": "Failed after 4 attempts: fetch failed",
+  "checksum": "sha256:711887b3b1e75ba76b18918823aec57081022633b3842591c89202ce2446a27c",
+  "last_error": null,
   "history": [
+    {
+      "at": "2027-01-01T23:48:23.109Z",
+      "ok": true
+    },
     {
       "at": "2027-01-01T18:24:59.124Z",
       "ok": false,
@@ -119,10 +123,6 @@
     },
     {
       "at": "2026-12-26T00:47:39.364Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T20:52:36.442Z",
       "ok": true
     }
   ]

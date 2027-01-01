@@ -1,17 +1,21 @@
 {
   "layer_id": "focos-calor",
   "published_at": null,
-  "fetched_at": "2027-01-01T18:22:20.610Z",
-  "last_success_at": "2027-01-01T10:14:35.169Z",
-  "status": "stale",
-  "consecutive_failures": 1,
+  "fetched_at": "2027-01-01T23:46:19.278Z",
+  "last_success_at": "2027-01-01T23:46:19.278Z",
+  "status": "fresh",
+  "consecutive_failures": 0,
   "feature_count": 0,
   "source_url": "https://firms.modaps.eosdis.nasa.gov/api/area/",
   "licence": "CC0-1.0",
   "attribution": "NASA LANCE FIRMS (NASA/GSFC/ESDIS)",
   "checksum": "sha256:ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
-  "last_error": "Failed after 4 attempts: fetch failed",
+  "last_error": null,
   "history": [
+    {
+      "at": "2027-01-01T23:46:19.278Z",
+      "ok": true
+    },
     {
       "at": "2027-01-01T18:22:20.610Z",
       "ok": false,
@@ -121,10 +125,6 @@
     },
     {
       "at": "2026-12-26T00:46:55.632Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T20:51:42.910Z",
       "ok": true
     }
   ]
