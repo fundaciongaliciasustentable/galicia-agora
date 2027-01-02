@@ -1,10 +1,10 @@
 {
   "layer_id": "perimetros-queimados",
   "published_at": "2026-12-15T08:07:53.762Z",
-  "fetched_at": "2027-01-01T02:47:24.706Z",
+  "fetched_at": "2027-01-02T03:54:19.670Z",
   "last_success_at": "2026-12-31T01:37:04.562Z",
   "status": "stale",
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "feature_count": 200,
   "source_url": "https://maps.effis.emergency.copernicus.eu/effis?service=WFS&request=GetFeature&version=2.0.0&typeNames=ms:modis.ba.poly.season&outputFormat=geojson&bbox=41.8,-9.35,43.8,-6.7,urn:ogc:def:crs:EPSG::4326",
   "licence": "CC-BY-4.0",
@@ -12,6 +12,11 @@
   "checksum": "sha256:3ed63810c11800260ba6a92c637662a1ffe99d495f6a4c729ccf4896dd301516",
   "last_error": "empty result (0 features)",
   "history": [
+    {
+      "at": "2027-01-02T03:54:19.670Z",
+      "ok": false,
+      "error": "empty result (0 features)"
+    },
     {
       "at": "2027-01-01T02:47:24.706Z",
       "ok": false,
@@ -35,10 +40,6 @@
     },
     {
       "at": "2026-12-26T18:33:19.830Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T15:45:50.133Z",
       "ok": true
     }
   ]

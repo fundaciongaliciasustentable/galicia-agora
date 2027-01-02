@@ -1,17 +1,22 @@
 {
   "layer_id": "crecida-episodios",
   "published_at": "2026-10-11T00:00:00.000Z",
-  "fetched_at": "2027-01-01T02:46:08.244Z",
+  "fetched_at": "2027-01-02T03:49:08.539Z",
   "last_success_at": "2026-12-30T00:15:56.710Z",
   "status": "stale",
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "feature_count": 479,
   "source_url": "https://servizos.meteogalicia.gal/mgafos/json/datos10min.action",
   "licence": "https://www.meteogalicia.gal/web/aviso-legal",
   "attribution": "Datos: Augas de Galicia e MeteoGalicia (Xunta de Galicia), caudais de 10 minutos non validados e choiva diaria das estacións. Rede fluvial: masas de auga de Augas de Galicia. Cálculos: Fundación Galicia Sustentable.",
   "checksum": "sha256:04640dbf7d149ee35f33997f29a0ad4420a89b81b5082725edbdb6a14de48215",
-  "last_error": "input layer estacions-meteo is stale: last good data 2026-12-31T22:04:15.556Z",
+  "last_error": "input layer estacions-meteo is stale: last good data 2027-01-01T10:13:54.773Z",
   "history": [
+    {
+      "at": "2027-01-02T03:49:08.539Z",
+      "ok": false,
+      "error": "input layer estacions-meteo is stale: last good data 2027-01-01T10:13:54.773Z"
+    },
     {
       "at": "2027-01-01T02:46:08.244Z",
       "ok": false,
@@ -36,10 +41,6 @@
     },
     {
       "at": "2026-12-26T18:32:19.824Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-25T15:44:14.169Z",
       "ok": true
     }
   ]
