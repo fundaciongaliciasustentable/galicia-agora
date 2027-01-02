@@ -1,17 +1,22 @@
 {
   "layer_id": "galicia-noticias",
   "published_at": null,
-  "fetched_at": "2027-01-02T03:49:35.319Z",
+  "fetched_at": "2027-01-02T10:54:14.217Z",
   "last_success_at": null,
   "status": "failed",
-  "consecutive_failures": 209,
+  "consecutive_failures": 210,
   "feature_count": 0,
   "source_url": "https://api.gdeltproject.org/api/v2/doc/doc",
   "licence": "https://www.gdeltproject.org/about.html#termsofuse",
   "attribution": "Fonte: The GDELT Project (https://www.gdeltproject.org/), API DOC 2.0: artigos de medios con sede en España que nomean cada concello e o seu ton medio. Consultas e suma de 7 días: cálculo propio da Fundación Galicia Sustentable.",
   "checksum": null,
-  "last_error": "GDELT answered no concello this run",
+  "last_error": "Invalid time value",
   "history": [
+    {
+      "at": "2027-01-02T10:54:14.217Z",
+      "ok": false,
+      "error": "Invalid time value"
+    },
     {
       "at": "2027-01-02T03:49:35.319Z",
       "ok": false,
@@ -146,11 +151,6 @@
       "at": "2026-12-26T13:47:14.941Z",
       "ok": false,
       "error": "GDELT answered no concello this run"
-    },
-    {
-      "at": "2026-12-26T06:46:53.170Z",
-      "ok": false,
-      "error": "Invalid time value"
     }
   ]
 }
